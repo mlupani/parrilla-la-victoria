@@ -130,13 +130,28 @@ const YELLOW_COLORS = {
   900: '#0f172a',
 }
 
+
+// color celeste
+const BLUE_COLORS = {
+  50: '#e0f2fe',
+  100: '#bae6fd',
+  200: '#7dd3fc',
+  300: '#38bdf8',
+  400: '#0ea5e9',
+  500: '#0284c7', // 👈 Color principal
+  600: '#0369a1',
+  700: '#075985',
+  800: '#0c4a6e',
+  900: '#1e3a8a',
+};
+
 // ========================================
 // 🎯 SELECCIONA TU PALETA AQUÍ
 // ========================================
 // Cambia estas variables para cambiar toda la web:
 
 const PRIMARY_COLORS = DARK_COLORS;     // 👈 Cambia aquí tu color principal
-const SECONDARY_COLORS = DARK_COLORS; // 👈 Cambia aquí tu color secundario
+const SECONDARY_COLORS = BLUE_COLORS; // 👈 Cambia aquí tu color secundario
 
 export default {
   content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
