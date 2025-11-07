@@ -4,34 +4,15 @@ const title = import.meta.env.PUBLIC_TITLE;
 const title_image = import.meta.env.PUBLIC_TITLE_IMAGE;
 const description = import.meta.env.PUBLIC_DESCRIPTION;
 const subtitle = import.meta.env.PUBLIC_SUBTITLE;
-const hero_video = import.meta.env.PUBLIC_HERO_VIDEO;
+const hero_image_desktop = import.meta.env.PUBLIC_HERO_IMAGE_DESKTOP;
+const hero_image_mobile = import.meta.env.PUBLIC_HERO_IMAGE_MOBILE;
 ---
 
 <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
   <!-- Background Image -->
   <div class="absolute inset-0 z-0">
-    {
-      hero_video ? (
-        <video 
-          src={hero_video} 
-          class="w-full h-full object-cover"
-          autoplay
-          muted
-          loop
-        />
-      ) : (
-        <img 
-          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
-          alt="Interior del restaurante"
-          class="w-full h-full object-cover"
-        />
-      )
-    }
-    <img 
-      src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
-      alt="Interior del restaurante"
-      class="w-full h-full object-cover"
-    />
+        <img src={hero_image_desktop} alt="Interior del restaurante" class="w-full h-full object-cover hidden md:block" />
+        <img src={hero_image_mobile} alt="Interior del restaurante" class="w-full h-full object-cover block md:hidden" />
     <div class="absolute inset-0 bg-black/20"></div>
   </div>
 
@@ -41,7 +22,7 @@ const hero_video = import.meta.env.PUBLIC_HERO_VIDEO;
       title_image ? (
         <img src={title_image} alt="Title Image" class="w-full h-full object-cover" />
       ) : (
-        <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight resero">
+        <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">
           {title}
           {
             subtitle && (
