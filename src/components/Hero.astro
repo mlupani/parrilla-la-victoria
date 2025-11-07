@@ -5,14 +5,14 @@ const title_image = import.meta.env.PUBLIC_TITLE_IMAGE;
 const description = import.meta.env.PUBLIC_DESCRIPTION;
 const subtitle = import.meta.env.PUBLIC_SUBTITLE;
 const hero_image_desktop = import.meta.env.PUBLIC_HERO_IMAGE_DESKTOP;
-const hero_image_mobile = import.meta.env.PUBLIC_HERO_IMAGE_MOBILE;
+const hero_video_mobile = import.meta.env.PUBLIC_HERO_VIDEO_MOBILE;
 ---
 
 <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
   <!-- Background Image -->
   <div class="absolute inset-0 z-0">
         <img src={hero_image_desktop} alt="Interior del restaurante" class="w-full h-full object-cover hidden md:block" />
-        <img src={hero_image_mobile} alt="Interior del restaurante" class="w-full h-full object-cover block md:hidden" />
+        <video src={hero_video_mobile} autoplay muted loop class="w-full h-full object-cover block md:hidden" />
     <div class="absolute inset-0 bg-black/20"></div>
   </div>
 
